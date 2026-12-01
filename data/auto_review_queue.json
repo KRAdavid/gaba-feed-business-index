@@ -1,8 +1,36 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-11-20T00:50:01+00:00",
-  "count": 1,
+  "generated_at": "2026-12-01T08:43:13+00:00",
+  "count": 2,
   "items": [
+    {
+      "item_id": "research-94e6a692cf3b32805cd1",
+      "category": "research",
+      "source_type": "pubmed",
+      "title": "Metabolomic profiling of neat uterine luminal fluid in cows: local enrichment and nutritional modulation.",
+      "summary": "Uterine luminal fluid influences embryonic development and the subsequent phenotype of offspring, yet its detailed metabolomic composition remains poorly characterized. Here, minimally invasive transcervical techniques were employed to collect neat uterine fluid from postpartum dairy cows and cyclic beef cows to allow for metabolomic profiling via targeted mass spectrometry.",
+      "source_name": "The veterinary quarterly",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41496624/",
+      "published_at": "2026",
+      "detected_at": "2026-12-01T08:34:33+00:00",
+      "doi": "10.1007/s43032-019-00040-5",
+      "pmid": "41496624",
+      "species": "Dairy Cattle",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "auto_publish": false,
+      "official_source": false,
+      "tags": [
+        "GABA",
+        "animal nutrition",
+        "research"
+      ],
+      "metadata": {
+        "publication_types": [
+          "Journal Article"
+        ]
+      }
+    },
     {
       "item_id": "research-54926d8b5c25e90ed1a2",
       "category": "research",
@@ -12,7 +40,7 @@
       "source_name": "Nutritional neuroscience",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43004570/",
       "published_at": "2026",
-      "detected_at": "2026-11-30T00:54:57+00:00",
+      "detected_at": "2026-12-01T08:34:33+00:00",
       "doi": "10.1080/1028415x.2026.2754293",
       "pmid": "43004570",
       "species": "Pig",
