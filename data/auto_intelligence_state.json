@@ -10,7 +10,7 @@
       "selected_url": "https://www.efsa.europa.eu/en/topics/topic/feed-additives",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-02T15:10:48+00:00",
+      "last_success_at": "2026-12-02T15:22:06+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -23,20 +23,20 @@
       "selected_url": "https://www.fao.org/animal-production/en",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-02T15:18:11+00:00",
+      "last_success_at": "2026-12-02T15:29:30+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
     },
     "kr-mafra-feed-policy": {
-      "digest": "06762097d089b91f827247d647830e26250643841e12c14e12abfd24cdde47e1",
-      "candidate_digest": "03be02c7c068355a68e28df639e228348f522cde318b5c60304284ca529e2bb2",
-      "candidate_count": 1,
+      "digest": "03be02c7c068355a68e28df639e228348f522cde318b5c60304284ca529e2bb2",
+      "candidate_digest": "",
+      "candidate_count": 0,
       "url": "https://www.mafra.go.kr/bbs/home/791/rssList.do?row=50",
       "selected_url": "https://www.mafra.go.kr/bbs/home/791/rssList.do?row=50",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-02T15:10:31+00:00",
+      "last_success_at": "2026-12-02T15:22:00+00:00",
       "last_failure_at": "2026-10-03T22:00:57+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -49,7 +49,7 @@
       "selected_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-02T15:10:44+00:00",
+      "last_success_at": "2026-12-02T15:22:03+00:00",
       "last_failure_at": "2026-11-27T01:49:16+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -62,15 +62,15 @@
       "selected_url": "https://www.fda.gov/animal-food-feeds",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-02T15:10:48+00:00",
+      "last_success_at": "2026-12-02T15:22:10+00:00",
       "last_failure_at": "2026-11-22T23:39:44+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
     },
     "au-apvma-animal-feed": {
       "last_success_at": "",
-      "last_failure_at": "2026-12-02T15:18:11+00:00",
-      "consecutive_failures": 205,
+      "last_failure_at": "2026-12-02T15:29:29+00:00",
+      "consecutive_failures": 206,
       "selected_url": "",
       "fallback_used": true,
       "response_status": "request failed after 3 attempts: https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/acceptable-nutritional-messages: The read operation timed out"
@@ -83,13 +83,13 @@
       "selected_url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.TAD.ATM&df%5Bds%5D=DisseminateFinalDMZ&df%5Bid%5D=DSD_AGR%40DF_OUTLOOK_2026_2035",
       "fallback_count": 1,
       "fallback_used": true,
-      "last_success_at": "2026-12-02T15:18:16+00:00",
+      "last_success_at": "2026-12-02T15:29:34+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
     }
   },
-  "last_run_at": "2026-12-02T15:18:16+00:00",
-  "last_success_at": "2026-12-02T15:18:16+00:00",
+  "last_run_at": "2026-12-02T15:29:34+00:00",
+  "last_success_at": "2026-12-02T15:29:34+00:00",
   "last_content_change_at": "2026-12-01T08:43:13+00:00"
 }
