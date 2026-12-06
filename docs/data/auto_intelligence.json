@@ -544,8 +544,15 @@
   ],
   "failures": [
     {
+      "source": "us-fda-animal-food",
+      "error": "request failed after 3 attempts: https://www.fda.gov/animal-food-feeds: HTTP Error 401: Unauthorized",
+      "attempted_urls": [
+        "https://www.fda.gov/animal-food-feeds"
+      ]
+    },
+    {
       "source": "au-apvma-animal-feed",
-      "error": "request failed after 3 attempts: https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/acceptable-nutritional-messages: The read operation timed out",
+      "error": "request failed after 3 attempts: https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/acceptable-nutritional-messages: HTTP Error 403: Forbidden",
       "attempted_urls": [
         "https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/animal-feed-products",
         "https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/stockfeed-petfood-regulation",
