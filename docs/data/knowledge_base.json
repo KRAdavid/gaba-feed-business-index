@@ -1,14 +1,26 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-01T08:43:13+00:00",
-  "count": 19,
+  "updated_at": "2026-12-07T00:31:50+00:00",
+  "count": 20,
   "counts": {
-    "paper": 9,
+    "paper": 10,
     "policy": 8,
     "statistics": 1,
     "market": 1
   },
   "items": [
+    {
+      "id": "research-52b72a5b35386db1e13d",
+      "type": "paper",
+      "category": "research · Multi-species",
+      "date": "2027",
+      "title": "Microwave drying of germinated brown rice: Starch gelatinization and multiscale structural reorganization linked to physicochemical properties and in vitro digestibility, with associated changes in γ-aminobutyric acid (GABA), phenolics, and flavonoids.",
+      "summary": "Microwave drying (MD) combines dehydration with volumetric dielectric heating, but the resulting starch structure, digestibility, and quality changes in germinated brown rice (GBR) remain unclear.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143395/",
+      "source": "Food research international (Ottawa, Ont.)",
+      "evidence_grade": "C",
+      "confidence": "medium"
+    },
     {
       "id": "policy-8bc522a129a934b683bd",
       "type": "policy",

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-01T08:43:13+00:00",
+  "generated_at": "2026-12-07T00:31:50+00:00",
   "status": "partial",
   "sources": {
     "pubmed": true,
@@ -10,11 +10,39 @@
     "curated": 11
   },
   "counts": {
-    "collected_this_run": 13,
-    "auto_published": 19,
+    "collected_this_run": 14,
+    "auto_published": 20,
     "review_queue": 2
   },
   "items": [
+    {
+      "item_id": "research-52b72a5b35386db1e13d",
+      "category": "research",
+      "source_type": "pubmed",
+      "title": "Microwave drying of germinated brown rice: Starch gelatinization and multiscale structural reorganization linked to physicochemical properties and in vitro digestibility, with associated changes in γ-aminobutyric acid (GABA), phenolics, and flavonoids.",
+      "summary": "Microwave drying (MD) combines dehydration with volumetric dielectric heating, but the resulting starch structure, digestibility, and quality changes in germinated brown rice (GBR) remain unclear.",
+      "source_name": "Food research international (Ottawa, Ont.)",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43143395/",
+      "published_at": "2027",
+      "detected_at": "2026-12-07T00:23:20+00:00",
+      "doi": "10.1016/j.foodres.2026.121238",
+      "pmid": "43143395",
+      "species": "Multi-species",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "auto_publish": true,
+      "official_source": false,
+      "tags": [
+        "GABA",
+        "animal nutrition",
+        "research"
+      ],
+      "metadata": {
+        "publication_types": [
+          "Journal Article"
+        ]
+      }
+    },
     {
       "item_id": "policy-8bc522a129a934b683bd",
       "category": "policy",
