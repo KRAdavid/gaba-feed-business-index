@@ -10,7 +10,7 @@
       "selected_url": "https://www.efsa.europa.eu/en/topics/topic/feed-additives",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-09T03:49:31+00:00",
+      "last_success_at": "2026-12-09T03:58:21+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -23,7 +23,7 @@
       "selected_url": "https://www.fao.org/animal-production/en",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-09T03:56:51+00:00",
+      "last_success_at": "2026-12-09T04:05:43+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -36,7 +36,7 @@
       "selected_url": "https://www.mafra.go.kr/bbs/home/791/rssList.do?row=50",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-09T03:49:28+00:00",
+      "last_success_at": "2026-12-09T03:58:17+00:00",
       "last_failure_at": "2026-10-03T22:00:57+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -49,7 +49,7 @@
       "selected_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-09T03:49:31+00:00",
+      "last_success_at": "2026-12-09T03:58:20+00:00",
       "last_failure_at": "2026-11-27T01:49:16+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -59,17 +59,17 @@
       "candidate_digest": "",
       "candidate_count": 0,
       "url": "https://www.fda.gov/animal-food-feeds",
-      "selected_url": "",
+      "selected_url": "https://www.fda.gov/animal-food-feeds",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-08T06:09:24+00:00",
-      "last_failure_at": "2026-12-09T03:49:35+00:00",
-      "consecutive_failures": 2,
-      "response_status": "request failed after 3 attempts: https://www.fda.gov/animal-food-feeds: HTTP Error 404: Not Found"
+      "last_success_at": "2026-12-09T03:58:21+00:00",
+      "last_failure_at": "2026-12-08T06:19:09+00:00",
+      "consecutive_failures": 0,
+      "response_status": "ok"
     },
     "au-apvma-animal-feed": {
       "last_success_at": "",
-      "last_failure_at": "2026-12-09T03:56:51+00:00",
+      "last_failure_at": "2026-12-09T04:05:42+00:00",
       "consecutive_failures": 217,
       "selected_url": "",
       "fallback_used": true,
@@ -83,13 +83,13 @@
       "selected_url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.TAD.ATM&df%5Bds%5D=DisseminateFinalDMZ&df%5Bid%5D=DSD_AGR%40DF_OUTLOOK_2026_2035",
       "fallback_count": 1,
       "fallback_used": true,
-      "last_success_at": "2026-12-09T03:56:55+00:00",
+      "last_success_at": "2026-12-09T04:05:47+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
     }
   },
-  "last_run_at": "2026-12-09T03:56:55+00:00",
-  "last_success_at": "2026-12-09T03:56:55+00:00",
+  "last_run_at": "2026-12-09T04:05:47+00:00",
+  "last_success_at": "2026-12-09T04:05:47+00:00",
   "last_content_change_at": "2026-12-07T00:31:50+00:00"
 }
