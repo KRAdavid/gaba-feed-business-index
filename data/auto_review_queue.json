@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-10T07:50:11+00:00",
-  "count": 1,
+  "generated_at": "2026-12-13T07:40:17+00:00",
+  "count": 2,
   "items": [
     {
       "item_id": "research-94e6a692cf3b32805cd1",
@@ -12,10 +12,38 @@
       "source_name": "The veterinary quarterly",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41496624/",
       "published_at": "2026",
-      "detected_at": "2026-12-12T09:58:06+00:00",
+      "detected_at": "2026-12-13T07:37:06+00:00",
       "doi": "10.1007/s43032-019-00040-5",
       "pmid": "41496624",
       "species": "Dairy Cattle",
+      "evidence_grade": "C",
+      "confidence": "medium",
+      "auto_publish": false,
+      "official_source": false,
+      "tags": [
+        "GABA",
+        "animal nutrition",
+        "research"
+      ],
+      "metadata": {
+        "publication_types": [
+          "Journal Article"
+        ]
+      }
+    },
+    {
+      "item_id": "research-ea8811eaf9ca8ed104e5",
+      "category": "research",
+      "source_type": "pubmed",
+      "title": "Transcriptomic Insights into the Mechanism of Appetite Factor Motilin Injection in the Yangtze Sturgeon Acipenser dabryanus.",
+      "summary": "Motilin (Mln), as a key gastrointestinal hormone, has been demonstrated to significantly stimulate feeding in mammals. However, its mechanism of appetite regulation in fish remains unclear. To explore the mechanism of Mln in regulating the appetite of Yangtze sturgeon Acipenser dabryanus, fish received a single intraperitoneal injection of 90 ng/g Mln-NH2 or PBS (n = 3 biological replicates per group; one whole brain per fish).",
+      "source_name": "International journal of molecular sciences",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43176198/",
+      "published_at": "2026",
+      "detected_at": "2026-12-13T07:37:06+00:00",
+      "doi": "10.3390/ijms272310760",
+      "pmid": "43176198",
+      "species": "Aquaculture",
       "evidence_grade": "C",
       "confidence": "medium",
       "auto_publish": false,

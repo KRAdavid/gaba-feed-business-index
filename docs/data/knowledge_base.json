@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T07:50:11+00:00",
-  "count": 20,
+  "updated_at": "2026-12-13T07:40:17+00:00",
+  "count": 21,
   "counts": {
-    "paper": 10,
+    "paper": 11,
     "policy": 8,
     "statistics": 1,
     "market": 1
@@ -67,6 +67,18 @@
       "url": "https://www.efsa.europa.eu/en/topics/topic/feed-additives",
       "source": "European Food Safety Authority",
       "evidence_grade": "A",
+      "confidence": "high"
+    },
+    {
+      "id": "research-6ef532683489b8eca4cd",
+      "type": "paper",
+      "category": "research · Aquaculture",
+      "date": "2026",
+      "title": "Selective Physiological and Transcriptional Responses to Dietary γ-Aminobutyric Acid (GABA) and Taurine in Juvenile Pacific White Shrimp (Penaeus vannamei) Under Acute Cold Stress.",
+      "summary": "Acute cold exposure can disrupt metabolic regulation and ionic balance in Pacific white shrimp (Penaeus vannamei), altering circulating biochemical indicators and electrolyte concentrations and motivating the evaluation of nutritional strategies to support physiological stability. This study investigated the individual and combined effects of dietary γ-aminobutyric acid (GABA) and taurine on growth, plasma biochemical parameters, and hepatopancreatic gene expression during acute cold exposure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175979/",
+      "source": "International journal of molecular sciences",
+      "evidence_grade": "B",
       "confidence": "high"
     },
     {
