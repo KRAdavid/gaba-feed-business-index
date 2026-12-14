@@ -3,14 +3,14 @@
   "semantic_digest": "443593818b77666a4ef708e435d5192064ec30b85af6e28452a40dbb5e98a33d",
   "official_monitors": {
     "eu-efsa-feed-additives": {
-      "digest": "4eccc23c14ce7d0e8ca4b02750d6f3a1b0ec8457727616d89360a81c3ed5cdd2",
-      "candidate_digest": "42f27b26b33209e0e071c5eb1259c237442f176a39c6b870473b37fecd636164",
-      "candidate_count": 1,
+      "digest": "42f27b26b33209e0e071c5eb1259c237442f176a39c6b870473b37fecd636164",
+      "candidate_digest": "",
+      "candidate_count": 0,
       "url": "https://www.efsa.europa.eu/en/topics/topic/feed-additives",
       "selected_url": "https://www.efsa.europa.eu/en/topics/topic/feed-additives",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-14T08:02:47+00:00",
+      "last_success_at": "2026-12-14T08:36:38+00:00",
       "last_failure_at": "2026-12-10T07:59:08+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -23,7 +23,7 @@
       "selected_url": "https://www.fao.org/animal-production/en",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-14T08:10:07+00:00",
+      "last_success_at": "2026-12-14T08:44:00+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -33,26 +33,26 @@
       "candidate_digest": "5b28b3829addf0d4a5c0d23e0738896cb85ad2fc08ac84011b572d57cb1ec526",
       "candidate_count": 1,
       "url": "https://www.mafra.go.kr/bbs/home/791/rssList.do?row=50",
-      "selected_url": "https://www.mafra.go.kr/bbs/home/791/rssList.do?row=50",
+      "selected_url": "",
       "fallback_count": 0,
-      "fallback_used": false,
+      "fallback_used": true,
       "last_success_at": "2026-12-14T08:02:39+00:00",
-      "last_failure_at": "2026-10-03T22:00:57+00:00",
-      "consecutive_failures": 0,
-      "response_status": "ok"
+      "last_failure_at": "2026-12-14T08:30:52+00:00",
+      "consecutive_failures": 1,
+      "response_status": "request failed after 3 attempts: https://www.mafra.go.kr/: <urlopen error timed out>"
     },
     "kr-feed-control-act": {
       "digest": "114fd054dceaaeb340aac8ab88e2faf63bc6862dfa3935f605b6eee9bd8a2bf5",
       "candidate_digest": "",
       "candidate_count": 0,
       "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95",
-      "selected_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95",
+      "selected_url": "",
       "fallback_count": 0,
-      "fallback_used": false,
+      "fallback_used": true,
       "last_success_at": "2026-12-14T08:02:46+00:00",
-      "last_failure_at": "2026-11-27T01:49:16+00:00",
-      "consecutive_failures": 0,
-      "response_status": "ok"
+      "last_failure_at": "2026-12-14T08:36:37+00:00",
+      "consecutive_failures": 1,
+      "response_status": "request failed after 3 attempts: https://apis.data.go.kr/1170000/law/lawSearchList.do: <urlopen error timed out>"
     },
     "us-fda-animal-food": {
       "digest": "ea78f27043ff252d9ceb0ddcc5b31794472a5cdc37357781299530ab10ad0f2b",
@@ -62,15 +62,15 @@
       "selected_url": "https://www.fda.gov/animal-food-feeds",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-14T08:02:47+00:00",
+      "last_success_at": "2026-12-14T08:36:38+00:00",
       "last_failure_at": "2026-12-13T07:37:36+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
     },
     "au-apvma-animal-feed": {
       "last_success_at": "",
-      "last_failure_at": "2026-12-14T08:10:07+00:00",
-      "consecutive_failures": 226,
+      "last_failure_at": "2026-12-14T08:43:59+00:00",
+      "consecutive_failures": 227,
       "selected_url": "",
       "fallback_used": true,
       "response_status": "request failed after 3 attempts: https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/acceptable-nutritional-messages: The read operation timed out"
@@ -83,13 +83,13 @@
       "selected_url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.TAD.ATM&df%5Bds%5D=DisseminateFinalDMZ&df%5Bid%5D=DSD_AGR%40DF_OUTLOOK_2026_2035",
       "fallback_count": 1,
       "fallback_used": true,
-      "last_success_at": "2026-12-14T08:10:11+00:00",
+      "last_success_at": "2026-12-14T08:44:04+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
     }
   },
-  "last_run_at": "2026-12-14T08:10:11+00:00",
-  "last_success_at": "2026-12-14T08:10:11+00:00",
+  "last_run_at": "2026-12-14T08:44:04+00:00",
+  "last_success_at": "2026-12-14T08:44:04+00:00",
   "last_content_change_at": "2026-12-14T08:10:11+00:00"
 }
