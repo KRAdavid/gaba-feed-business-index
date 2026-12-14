@@ -1709,8 +1709,8 @@
   },
   "auto_intelligence": {
     "version": "2.0.0",
-    "generated_at": "2026-12-13T07:40:17+00:00",
-    "count": 21,
+    "generated_at": "2026-12-14T08:10:11+00:00",
+    "count": 22,
     "items": [
       {
         "item_id": "research-52b72a5b35386db1e13d",
@@ -1853,6 +1853,34 @@
           "source_id": "eu-efsa-feed-additives",
           "content_hash": "77b02e78a3be46a014ca7cf20025474f7f2dedc7697a9af1bf62a599368762fb",
           "confirmation_runs": 2
+        }
+      },
+      {
+        "item_id": "research-a6cc350179cf42323290",
+        "category": "research",
+        "source_type": "pubmed",
+        "title": "Selective Physiological and Transcriptional Responses to Dietary γ-Aminobutyric Acid (GABA) and Taurine in Juvenile Pacific White Shrimp (Penaeus vannamei) Under Acute Cold Stress.",
+        "summary": "Acute cold exposure can disrupt metabolic regulation and ionic balance in Pacific white shrimp (Penaeus vannamei), altering circulating biochemical indicators and electrolyte concentrations and motivating the evaluation of nutritional strategies to support physiological stability. This study investigated the individual and combined effects of dietary γ-aminobutyric acid (GABA) and taurine on growth, plasma biochemical parameters, and hepatopancreatic gene expression during acute cold exposure.",
+        "source_name": "International journal of molecular sciences",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43175979/",
+        "published_at": "2026",
+        "detected_at": "2026-12-14T08:01:40+00:00",
+        "doi": "10.3390/ani14202965",
+        "pmid": "43175979",
+        "species": "Aquaculture",
+        "evidence_grade": "B",
+        "confidence": "high",
+        "auto_publish": true,
+        "official_source": false,
+        "tags": [
+          "GABA",
+          "animal nutrition",
+          "research"
+        ],
+        "metadata": {
+          "publication_types": [
+            "Journal Article"
+          ]
         }
       },
       {
@@ -2296,7 +2324,7 @@
       }
     ]
   },
-  "auto_intelligence_updated_at": "2026-12-13T07:40:17+00:00",
+  "auto_intelligence_updated_at": "2026-12-14T08:10:11+00:00",
   "pricing_reference": {
     "schema_version": "1.2.0",
     "effective_date": "2026-08-10",
