@@ -628,6 +628,10 @@
   ],
   "failures": [
     {
+      "source": "europe_pmc",
+      "error": "request failed after 3 attempts: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22gamma-aminobutyric+acid%22+OR+TITLE_ABS%3AGABA%29+AND+TITLE_ABS%3A%22heat+stress%22+AND+%28TITLE_ABS%3Aanimal+OR+TITLE_ABS%3Alivestock+OR+TITLE_ABS%3Apoultry%29%29+AND+FIRST_PDATE%3A%5"
+    },
+    {
       "source": "au-apvma-animal-feed",
       "error": "request failed after 3 attempts: https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/acceptable-nutritional-messages: The read operation timed out",
       "attempted_urls": [
