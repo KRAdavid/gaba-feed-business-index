@@ -10,7 +10,7 @@
     "curated": 11
   },
   "counts": {
-    "collected_this_run": 18,
+    "collected_this_run": 16,
     "auto_published": 22,
     "review_queue": 2
   },
@@ -628,23 +628,8 @@
   ],
   "failures": [
     {
-      "source": "kr-mafra-feed-policy",
-      "error": "request failed after 3 attempts: https://www.mafra.go.kr/: <urlopen error timed out>",
-      "attempted_urls": [
-        "https://www.mafra.go.kr/bbs/home/791/rssList.do?row=50",
-        "https://www.mafra.go.kr/bbs/home/792/rssList.do?row=50",
-        "https://www.mafra.go.kr/bbs/home/788/rssList.do?row=50",
-        "https://www.mafra.go.kr/"
-      ]
-    },
-    {
-      "source": "kr-feed-control-act",
-      "error": "request failed after 3 attempts: https://apis.data.go.kr/1170000/law/lawSearchList.do: <urlopen error timed out>",
-      "attempted_urls": [
-        "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95",
-        "https://open.law.go.kr/LSO/openApi/guideResult.do?htmlName=ordinInfoGuide",
-        "https://apis.data.go.kr/1170000/law/lawSearchList.do"
-      ]
+      "source": "europe_pmc",
+      "error": "request failed after 3 attempts: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22gamma-aminobutyric+acid%22+OR+TITLE_ABS%3AGABA%29+AND+%28TITLE_ABS%3Afeed+OR+TITLE_ABS%3Adiet+OR+TITLE_ABS%3Anutrition%29+AND+%28TITLE_ABS%3Apig+OR+TITLE_ABS%3Abroiler+OR+TITLE_ABS%3Ac"
     },
     {
       "source": "au-apvma-animal-feed",
