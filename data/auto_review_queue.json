@@ -1,8 +1,36 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-14T08:10:11+00:00",
-  "count": 2,
+  "generated_at": "2026-12-24T23:13:07+00:00",
+  "count": 3,
   "items": [
+    {
+      "item_id": "research-985ea652adb3dea46053",
+      "category": "research",
+      "source_type": "pubmed",
+      "title": "Chronic crowding stress-induced growth and immunity suppression in juvenile Largemouth bass (Micropterus salmoides): involvement of brain-gut axis dysregulation.",
+      "summary": "Crowding stress is a prevalent stressor in intensive aquaculture that impairs fish growth and immunity. However, its underlying mechanisms remain poorly understood. This study investigated the effects of chronic crowding stress on the brain-gut axis in juvenile largemouth bass (Micropterus salmoides) over 60 days.",
+      "source_name": "Fish & shellfish immunology",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234029/",
+      "published_at": "2026",
+      "detected_at": "2026-12-24T23:05:09+00:00",
+      "doi": "10.1016/j.fsi.2026.111888",
+      "pmid": "43234029",
+      "species": "Aquaculture",
+      "evidence_grade": "B",
+      "confidence": "medium",
+      "auto_publish": false,
+      "official_source": false,
+      "tags": [
+        "GABA",
+        "animal nutrition",
+        "research"
+      ],
+      "metadata": {
+        "publication_types": [
+          "Journal Article"
+        ]
+      }
+    },
     {
       "item_id": "research-94e6a692cf3b32805cd1",
       "category": "research",
@@ -12,7 +40,7 @@
       "source_name": "The veterinary quarterly",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41496624/",
       "published_at": "2026",
-      "detected_at": "2026-12-23T23:34:26+00:00",
+      "detected_at": "2026-12-24T23:05:08+00:00",
       "doi": "10.1007/s43032-019-00040-5",
       "pmid": "41496624",
       "species": "Dairy Cattle",
@@ -40,7 +68,7 @@
       "source_name": "International journal of molecular sciences",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43176198/",
       "published_at": "2026",
-      "detected_at": "2026-12-23T23:34:26+00:00",
+      "detected_at": "2026-12-24T23:05:08+00:00",
       "doi": "10.1016/j.mce.2014.08.009",
       "pmid": "43176198",
       "species": "Aquaculture",
