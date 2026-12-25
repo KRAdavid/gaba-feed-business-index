@@ -628,6 +628,14 @@
   ],
   "failures": [
     {
+      "source": "eu-efsa-feed-additives",
+      "error": "request failed after 3 attempts: https://www.efsa.europa.eu/en/applications/feedadditives: HTTP Error 429: Too Many Requests",
+      "attempted_urls": [
+        "https://www.efsa.europa.eu/en/topics/topic/feed-additives",
+        "https://www.efsa.europa.eu/en/applications/feedadditives"
+      ]
+    },
+    {
       "source": "au-apvma-animal-feed",
       "error": "request failed after 3 attempts: https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/acceptable-nutritional-messages: The read operation timed out",
       "attempted_urls": [
