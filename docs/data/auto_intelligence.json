@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-24T23:13:07+00:00",
+  "generated_at": "2026-12-29T02:14:11+00:00",
   "status": "partial",
   "sources": {
     "pubmed": true,
@@ -10,9 +10,9 @@
     "curated": 11
   },
   "counts": {
-    "collected_this_run": 14,
+    "collected_this_run": 13,
     "auto_published": 22,
-    "review_queue": 3
+    "review_queue": 2
   },
   "items": [
     {
@@ -635,22 +635,6 @@
         "https://www.mafra.go.kr/bbs/home/792/rssList.do?row=50",
         "https://www.mafra.go.kr/bbs/home/788/rssList.do?row=50",
         "https://www.mafra.go.kr/"
-      ]
-    },
-    {
-      "source": "kr-feed-control-act",
-      "error": "request failed after 3 attempts: https://apis.data.go.kr/1170000/law/lawSearchList.do: <urlopen error timed out>",
-      "attempted_urls": [
-        "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95",
-        "https://open.law.go.kr/LSO/openApi/guideResult.do?htmlName=ordinInfoGuide",
-        "https://apis.data.go.kr/1170000/law/lawSearchList.do"
-      ]
-    },
-    {
-      "source": "us-fda-animal-food",
-      "error": "request failed after 3 attempts: https://www.fda.gov/animal-food-feeds: HTTP Error 404: Not Found",
-      "attempted_urls": [
-        "https://www.fda.gov/animal-food-feeds"
       ]
     },
     {
