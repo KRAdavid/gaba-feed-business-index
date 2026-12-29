@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-29T02:14:11+00:00",
+  "generated_at": "2026-12-29T02:15:51+00:00",
   "count": 2,
   "items": [
     {
@@ -12,7 +12,7 @@
       "source_name": "Fish & shellfish immunology",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234029/",
       "published_at": "2026",
-      "detected_at": "2026-12-29T01:58:41+00:00",
+      "detected_at": "2026-12-29T02:07:17+00:00",
       "doi": "10.1016/j.fsi.2026.111888",
       "pmid": "43234029",
       "species": "Aquaculture",
@@ -40,7 +40,7 @@
       "source_name": "The veterinary quarterly",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41496624/",
       "published_at": "2026",
-      "detected_at": "2026-12-29T01:58:39+00:00",
+      "detected_at": "2026-12-29T02:07:15+00:00",
       "doi": "10.1007/s43032-019-00040-5",
       "pmid": "41496624",
       "species": "Dairy Cattle",
