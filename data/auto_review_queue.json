@@ -1,35 +1,8 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-29T23:54:25+00:00",
-  "count": 3,
+  "generated_at": "2026-12-31T00:07:15+00:00",
+  "count": 2,
   "items": [
-    {
-      "item_id": "research-2d9899441f41cdfec430",
-      "category": "research",
-      "source_type": "crossref",
-      "title": "Pharmacological study of anticonvulsant properties of derivatives of benzoylpyridine oximes with nipecotic acid in comparison with sodium valproate and levetiracetam",
-      "summary": "Introduction: Epilepsy remains one of the most common chronic neurological disorders. Approximately 30% of patients fail to achieve adequate seizure control with standard antiseizure medications (ASMs), which necessitates the development of new ASMs. A promising target is the GABA transporter 1 (GAT1); however, the only selective GAT1 inhibitor, tiagabine, is not registered in the Russian Federation, creating a need to search for alternative chemical structures with this mechanism of action.",
-      "source_name": "Research Results in Pharmacology",
-      "source_url": "https://doi.org/10.18413/rrpharmacology.12.1214",
-      "published_at": "2026-12-29",
-      "detected_at": "2026-12-29T23:58:49+00:00",
-      "doi": "10.18413/rrpharmacology.12.1214",
-      "pmid": "",
-      "species": "Aquaculture",
-      "evidence_grade": "C",
-      "confidence": "medium",
-      "auto_publish": false,
-      "official_source": false,
-      "tags": [
-        "GABA",
-        "animal nutrition",
-        "research"
-      ],
-      "metadata": {
-        "type": "journal-article",
-        "review_required": true
-      }
-    },
     {
       "item_id": "research-985ea652adb3dea46053",
       "category": "research",
@@ -39,7 +12,7 @@
       "source_name": "Fish & shellfish immunology",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234029/",
       "published_at": "2026",
-      "detected_at": "2026-12-29T23:58:35+00:00",
+      "detected_at": "2026-12-30T23:47:00+00:00",
       "doi": "10.1016/j.fsi.2026.111888",
       "pmid": "43234029",
       "species": "Aquaculture",
@@ -67,7 +40,7 @@
       "source_name": "The veterinary quarterly",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41496624/",
       "published_at": "2026",
-      "detected_at": "2026-12-29T23:58:34+00:00",
+      "detected_at": "2026-12-30T23:46:58+00:00",
       "doi": "10.1007/s43032-019-00040-5",
       "pmid": "41496624",
       "species": "Dairy Cattle",
