@@ -10,7 +10,7 @@
       "selected_url": "https://www.efsa.europa.eu/en/topics/topic/feed-additives",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-30T23:59:52+00:00",
+      "last_success_at": "2026-12-31T00:11:47+00:00",
       "last_failure_at": "2026-12-25T23:15:24+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
@@ -23,36 +23,36 @@
       "selected_url": "https://www.fao.org/animal-production/en",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-31T00:07:11+00:00",
+      "last_success_at": "2026-12-31T00:19:07+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
     },
     "kr-mafra-feed-policy": {
       "digest": "310d55f5d78f8042757484f3c05b785bd78602de4415774d72aa17cf8babcaeb",
-      "candidate_digest": "",
-      "candidate_count": 0,
+      "candidate_digest": "ba1dded88c822195b61c418010675c041e8499607f9802d42181349bd753174b",
+      "candidate_count": 1,
       "url": "https://www.mafra.go.kr/bbs/home/791/rssList.do?row=50",
-      "selected_url": "",
+      "selected_url": "https://www.mafra.go.kr/bbs/home/791/rssList.do?row=50",
       "fallback_count": 0,
-      "fallback_used": true,
-      "last_success_at": "2026-12-29T23:58:53+00:00",
+      "fallback_used": false,
+      "last_success_at": "2026-12-31T00:11:41+00:00",
       "last_failure_at": "2026-12-30T23:54:25+00:00",
-      "consecutive_failures": 1,
-      "response_status": "request failed after 3 attempts: https://www.mafra.go.kr/: <urlopen error timed out>"
+      "consecutive_failures": 0,
+      "response_status": "ok"
     },
     "kr-feed-control-act": {
       "digest": "62529064461c1b1000544e4e5d707350ec87a2e43ebe10a1c2f787029f46c05b",
       "candidate_digest": "",
       "candidate_count": 0,
       "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95",
-      "selected_url": "",
+      "selected_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95",
       "fallback_count": 0,
-      "fallback_used": true,
-      "last_success_at": "2026-12-29T23:58:56+00:00",
+      "fallback_used": false,
+      "last_success_at": "2026-12-31T00:11:46+00:00",
       "last_failure_at": "2026-12-30T23:59:52+00:00",
-      "consecutive_failures": 1,
-      "response_status": "request failed after 3 attempts: https://apis.data.go.kr/1170000/law/lawSearchList.do: <urlopen error timed out>"
+      "consecutive_failures": 0,
+      "response_status": "ok"
     },
     "us-fda-animal-food": {
       "digest": "ddff9c5245d2aa72cfa81dbde02f9a6f7f2867ddb8e7039c50d798de37da642d",
@@ -62,15 +62,15 @@
       "selected_url": "https://www.fda.gov/animal-food-feeds",
       "fallback_count": 0,
       "fallback_used": false,
-      "last_success_at": "2026-12-30T23:59:53+00:00",
+      "last_success_at": "2026-12-31T00:11:47+00:00",
       "last_failure_at": "2026-12-13T07:37:36+00:00",
       "consecutive_failures": 0,
       "response_status": "ok"
     },
     "au-apvma-animal-feed": {
       "last_success_at": "",
-      "last_failure_at": "2026-12-31T00:07:10+00:00",
-      "consecutive_failures": 255,
+      "last_failure_at": "2026-12-31T00:19:07+00:00",
+      "consecutive_failures": 256,
       "selected_url": "",
       "fallback_used": true,
       "response_status": "request failed after 3 attempts: https://www.apvma.gov.au/registrations-and-permits/chemical-product-registration/acceptable-nutritional-messages: The read operation timed out"
@@ -83,13 +83,13 @@
       "selected_url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.TAD.ATM&df%5Bds%5D=DisseminateFinalDMZ&df%5Bid%5D=DSD_AGR%40DF_OUTLOOK_2026_2035",
       "fallback_count": 1,
       "fallback_used": true,
-      "last_success_at": "2026-12-31T00:07:15+00:00",
+      "last_success_at": "2026-12-31T00:19:12+00:00",
       "last_failure_at": "",
       "consecutive_failures": 0,
       "response_status": "ok"
     }
   },
-  "last_run_at": "2026-12-31T00:07:15+00:00",
-  "last_success_at": "2026-12-31T00:07:15+00:00",
+  "last_run_at": "2026-12-31T00:19:12+00:00",
+  "last_success_at": "2026-12-31T00:19:12+00:00",
   "last_content_change_at": "2026-12-31T00:07:15+00:00"
 }
