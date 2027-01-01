@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-31T00:07:15+00:00",
-  "count": 2,
+  "generated_at": "2027-01-01T23:59:05+00:00",
+  "count": 1,
   "items": [
     {
       "item_id": "research-985ea652adb3dea46053",
@@ -12,39 +12,11 @@
       "source_name": "Fish & shellfish immunology",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234029/",
       "published_at": "2026",
-      "detected_at": "2026-12-31T23:56:37+00:00",
+      "detected_at": "2027-01-01T23:51:19+00:00",
       "doi": "10.1016/j.fsi.2026.111888",
       "pmid": "43234029",
       "species": "Aquaculture",
       "evidence_grade": "B",
-      "confidence": "medium",
-      "auto_publish": false,
-      "official_source": false,
-      "tags": [
-        "GABA",
-        "animal nutrition",
-        "research"
-      ],
-      "metadata": {
-        "publication_types": [
-          "Journal Article"
-        ]
-      }
-    },
-    {
-      "item_id": "research-94e6a692cf3b32805cd1",
-      "category": "research",
-      "source_type": "pubmed",
-      "title": "Metabolomic profiling of neat uterine luminal fluid in cows: local enrichment and nutritional modulation.",
-      "summary": "Uterine luminal fluid influences embryonic development and the subsequent phenotype of offspring, yet its detailed metabolomic composition remains poorly characterized. Here, minimally invasive transcervical techniques were employed to collect neat uterine fluid from postpartum dairy cows and cyclic beef cows to allow for metabolomic profiling via targeted mass spectrometry.",
-      "source_name": "The veterinary quarterly",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41496624/",
-      "published_at": "2026",
-      "detected_at": "2026-12-31T23:56:36+00:00",
-      "doi": "10.1007/s43032-019-00040-5",
-      "pmid": "41496624",
-      "species": "Dairy Cattle",
-      "evidence_grade": "C",
       "confidence": "medium",
       "auto_publish": false,
       "official_source": false,

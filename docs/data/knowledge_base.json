@@ -1,14 +1,26 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T00:07:15+00:00",
-  "count": 22,
+  "updated_at": "2027-01-01T23:59:05+00:00",
+  "count": 23,
   "counts": {
-    "paper": 12,
+    "paper": 13,
     "policy": 8,
     "statistics": 1,
     "market": 1
   },
   "items": [
+    {
+      "id": "research-1a05c4d72c55a191e65b",
+      "type": "paper",
+      "category": "research · Aquaculture",
+      "date": "2027",
+      "title": "The role of calcium signaling pathways in gamma-aminobutyric acid-optimized growth and feed intake in sub-adult grass carp (Ctenopharyngodon idella).",
+      "summary": "Gamma-aminobutyric acid (GABA) serves as an important neuromodulator in the central nervous system, playing key roles in physiological processes related to feeding behavior, energy homeostasis, and immune defense in animals. However, whether and how dietary GABA regulates feed intake (FI) through central appetite-related signaling pathways in sub-adult grass carp remains unclear. This study investigated the effects of dietary GABA supplementation on growth performance and FI in sub-adult grass carp.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217437/",
+      "source": "Animal nutrition (Zhongguo xu mu shou yi xue hui)",
+      "evidence_grade": "B",
+      "confidence": "high"
+    },
     {
       "id": "research-52b72a5b35386db1e13d",
       "type": "paper",
